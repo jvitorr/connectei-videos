@@ -1,0 +1,117 @@
+/* connectei-rca • src/theme/themePrimitives.ts */
+:root {
+  --brand-50: hsl(258, 100%, 97%);
+  --brand-100: hsl(258, 95%, 92%);
+  --brand-200: hsl(258, 85%, 82%);
+  --brand-300: hsl(258, 70%, 68%);
+  --brand-400: hsl(258, 60%, 55%);
+  --brand-500: hsl(258, 55%, 48%);
+  --brand-600: hsl(258, 50%, 40%);
+  --brand-700: hsl(258, 45%, 32%);
+  --brand-800: hsl(258, 40%, 25%);
+  --brand-900: hsl(258, 35%, 18%);
+
+  --gray-50: hsl(220, 35%, 97%);
+  --gray-100: hsl(220, 30%, 94%);
+  --gray-200: hsl(220, 20%, 88%);
+  --gray-300: hsl(220, 20%, 80%);
+  --gray-400: hsl(220, 20%, 65%);
+  --gray-500: hsl(220, 20%, 42%);
+  --gray-600: hsl(220, 20%, 35%);
+  --gray-700: hsl(220, 20%, 25%);
+  --gray-800: hsl(220, 30%, 6%);
+  --gray-900: hsl(220, 35%, 3%);
+
+  --green-50: hsl(150, 50%, 96%);
+  --green-100: hsl(150, 45%, 90%);
+  --green-200: hsl(150, 45%, 80%);
+  --green-300: hsl(150, 40%, 65%);
+  --green-400: hsl(150, 40%, 45%);
+  --green-500: hsl(150, 40%, 35%);
+  --green-600: hsl(150, 40%, 28%);
+  --green-700: hsl(150, 40%, 20%);
+  --green-800: hsl(150, 45%, 15%);
+  --green-900: hsl(150, 50%, 10%);
+
+  --orange-50: hsl(35, 100%, 97%);
+  --orange-100: hsl(35, 95%, 90%);
+  --orange-200: hsl(35, 90%, 80%);
+  --orange-300: hsl(35, 90%, 65%);
+  --orange-400: hsl(35, 85%, 50%);
+  --orange-500: hsl(35, 85%, 42%);
+  --orange-600: hsl(35, 90%, 32%);
+  --orange-700: hsl(35, 90%, 25%);
+  --orange-800: hsl(35, 90%, 18%);
+  --orange-900: hsl(35, 90%, 12%);
+
+  --red-50: hsl(0, 90%, 97%);
+  --red-100: hsl(0, 85%, 92%);
+  --red-200: hsl(0, 85%, 85%);
+  --red-300: hsl(0, 75%, 70%);
+  --red-400: hsl(0, 70%, 55%);
+  --red-500: hsl(0, 70%, 45%);
+  --red-600: hsl(0, 70%, 38%);
+  --red-700: hsl(0, 70%, 30%);
+  --red-800: hsl(0, 70%, 20%);
+  --red-900: hsl(0, 70%, 13%);
+
+  --gradient-start: #79388d;
+  --gradient-mid: #a83c95;
+  --gradient-end: #ce4891;
+
+  --size-3xs: 10px;
+  --size-2xs: 0.65rem;
+  --size-xs: 11px;
+  --size-sm: 0.72rem;
+  --size-md: 12px;
+  --size-mdplus: 0.78rem;
+  --size-lg: 13px;
+  --size-lgplus: 14px;
+  --size-xl: 15px;
+  --size-2xl: 16px;
+  --size-3xl: 17px;
+  --size-4xl: 18px;
+  --size-5xl: 22px;
+  --size-display: 34px;
+
+  --font-primary: Gilroy, sans-serif;
+  --radius: 8px;
+  --brand-gradient: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  --primary: var(--brand-400);
+  --info: var(--brand-300);
+  --success: var(--green-400);
+  --warning: var(--orange-400);
+  --error: var(--red-400);
+}
+
+:root, [data-theme="light"] {
+  --background: var(--gray-50);
+  --paper: white;
+  --ink: var(--gray-800);
+  --secondary: var(--gray-600);
+  --thread: color-mix(in srgb, var(--brand-200) 12%, var(--paper));
+  --incoming: color-mix(in srgb, var(--brand-900) 7%, var(--paper));
+  --incoming-border: color-mix(in srgb, var(--brand-900) 9%, var(--paper));
+  --outgoing: color-mix(in srgb, var(--gradient-end) 18%, var(--paper));
+  --outgoing-border: color-mix(in srgb, var(--gradient-end) 25%, var(--paper));
+  --outgoing-meta: color-mix(in srgb, var(--gradient-end) 75%, var(--gray-800));
+  --note: color-mix(in srgb, var(--orange-300) 18%, var(--paper));
+}
+
+[data-theme="dark"] {
+  --background: var(--gray-900);
+  --paper: var(--gray-800);
+  --ink: var(--gray-50);
+  --secondary: var(--gray-400);
+  --info: var(--brand-700);
+  --success: var(--green-500);
+  --warning: var(--orange-500);
+  --error: var(--red-500);
+  --thread: color-mix(in srgb, var(--brand-900) 30%, var(--paper));
+  --incoming: color-mix(in srgb, var(--brand-300) 15%, var(--paper));
+  --incoming-border: color-mix(in srgb, var(--brand-300) 20%, var(--paper));
+  --outgoing: color-mix(in srgb, var(--gradient-end) 30%, var(--paper));
+  --outgoing-border: color-mix(in srgb, var(--gradient-end) 40%, var(--paper));
+  --outgoing-meta: color-mix(in srgb, var(--gradient-end) 55%, white);
+  --note: color-mix(in srgb, var(--orange-400) 22%, var(--paper));
+}

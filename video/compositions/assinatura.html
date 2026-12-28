@@ -1,0 +1,20 @@
+<template id="assinatura-template">
+  <div data-composition-id="assinatura" data-width="1920" data-height="1080" data-duration="3.5">
+    <section class="stage sign" data-theme="dark">
+      <div class="glow" data-layout-allow-overflow></div>
+      <img class="signature" src="assets/brand/logo/logo2.png" alt="Connectei">
+      <p id="fecho"></p>
+    </section>
+    <script>
+      (() => {
+        document.getElementById('fecho').textContent = window.textosDaPromo().fecho;
+        const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+        tl.from('.signature', { scale: .8, y: 58, duration: .7 }, 0)
+          .from('#fecho', { y: 36, opacity: 0, duration: .58 }, .28)
+          .to('.glow', { scale: 1.5, duration: 3.5, ease: 'sine.out' }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['assinatura'] = tl;
+      })();
+    </script>
+  </div>
+</template>

@@ -1,0 +1,67 @@
+<template id="connectei-template">
+  <div data-composition-id="connectei" data-width="1080" data-height="1920" data-duration="2.033333">
+    <style>
+      .brand-intro {
+        position:absolute; inset:0; overflow:hidden; background:var(--paper);
+        display:grid; place-items:center;
+      }
+      .brand-intro .light {
+        position:absolute; inset:0;
+        background:radial-gradient(ellipse 61% 43% at 49% 49%, color-mix(in srgb, var(--gradient-mid) 23%, transparent), transparent);
+      }
+      .brand-intro .lockup { position:relative; width:779px; height:154px; }
+      .brand-intro .drawing { position:absolute; width:172px; height:106px; left:5px; top:38px; overflow:visible; }
+      .brand-intro .wordmark { position:absolute; width:779px; height:154px; inset:0; }
+      .brand-intro .echo {
+        position:absolute; width:1800px; height:1111px; opacity:.07;
+        background:url("assets/brand/logo/mark.svg") center / contain no-repeat;
+      }
+      .brand-intro .trace { fill:none; stroke:white; stroke-width:130; stroke-linecap:round; stroke-dasharray:1000 2000; }
+    </style>
+    <section class="brand-intro" data-theme="dark">
+      <div class="light"></div>
+      <div class="echo" data-layout-allow-overflow></div>
+      <div class="lockup">
+        <!-- Mesmos vetores, máscara e gradiente do componente ConnecteiMark do RCA. -->
+        <svg class="drawing" viewBox="0 0 601 371" aria-hidden="true" data-layout-allow-overflow>
+          <defs>
+            <linearGradient id="cm-grad" gradientUnits="userSpaceOnUse" x1="0" y1="371" x2="601" y2="0">
+              <stop offset="0" stop-color="var(--gradient-start)"/>
+              <stop offset=".5" stop-color="var(--gradient-mid)"/>
+              <stop offset="1" stop-color="var(--gradient-end)"/>
+            </linearGradient>
+            <mask id="cm-a" maskUnits="userSpaceOnUse" x="-200" y="-300" width="1000" height="1000">
+              <path class="trace trace-a" pathLength="1000" d="M 262 46 C 245 46 232 46 220 46 C 150 50 95 100 95 170 C 95 255 160 319 235 319 C 290 319 335 290 352 248 C 362 225 364 210 368 195 C 374 170 380 152 398 140 C 412 133 432 132 452 134"/>
+            </mask>
+            <mask id="cm-b" maskUnits="userSpaceOnUse" x="-200" y="-300" width="1000" height="1000">
+              <path class="trace trace-b" pathLength="1000" transform="rotate(180 325 185)" d="M 262 46 C 245 46 232 46 220 46 C 150 50 95 100 95 170 C 95 255 160 319 235 319 C 290 319 335 290 352 248 C 362 225 364 210 368 195 C 374 170 380 152 398 140 C 412 133 432 132 452 134"/>
+            </mask>
+          </defs>
+          <g fill="url(#cm-grad)">
+            <path mask="url(#cm-a)" d="M 213.107 5.091 C 137.099 13.504, 76.327 66.007, 57.530 139.500 C 38.734 212.986, 68.419 290.245, 131.925 333.123 C 219.698 392.387, 343.698 359.094, 391.238 263.500 C 400.432 245.013, 404.715 231.431, 408.538 208.641 C 414.347 174.015, 419.301 163.327, 438.133 144.785 C 443.560 139.441, 448 134.900, 448 134.693 C 448 133.542, 431.311 126.749, 425.420 125.501 C 405 121.175, 370.399 126.990, 354.749 137.379 C 347.063 142.480, 341.439 149.004, 337.328 157.587 C 334.141 164.239, 332.589 169.808, 325.232 201 C 319.547 225.104, 313.379 236.818, 298.597 251.588 C 278.912 271.257, 256.720 281, 231.608 281 C 181.795 281, 136.310 236.338, 133.331 184.500 C 130.552 136.165, 172.251 91.092, 223.500 87.036 C 236.228 86.028, 243.240 83.741, 250.416 78.257 C 267.476 65.220, 271.225 40.545, 258.940 22.149 C 249.438 7.918, 235.255 2.640, 213.107 5.091 Z"/>
+            <path mask="url(#cm-b)" d="M 391.500 8.659 C 327.928 16.285, 274.298 54.062, 247.635 110 C 238.633 128.887, 235.673 139.411, 229.496 174.500 C 225.700 196.065, 218.234 209.963, 201.726 226.199 L 191.864 235.898 197.160 238.581 C 211.037 245.613, 223.808 247.743, 241.599 245.990 C 283.626 241.851, 301.641 227.847, 309.543 193.175 C 321.012 142.845, 327.766 128.808, 348.561 112.080 C 382.883 84.469, 423.665 81.882, 458.881 105.082 C 483.885 121.555, 501.500 148.205, 506.058 176.459 C 514.617 229.514, 471.633 279.579, 413.819 283.894 C 403.568 284.659, 401.530 285.133, 396.130 288.011 C 359.205 307.692, 371.386 363.782, 413.025 365.808 C 428.160 366.545, 454.986 361.510, 473.004 354.552 C 555.184 322.814, 602.356 236.879, 584.944 150.629 C 573.244 92.678, 528.877 40.416, 473.126 18.914 C 463.305 15.127, 443.846 10.326, 433.026 9.022 C 425.156 8.073, 398.340 7.839, 391.500 8.659 Z"/>
+            <path class="brand-dot" d="M 31.748 14.427 C 0.959 25.414, 10.636 72.576, 43.321 70.827 C 74.265 69.172, 81.853 27.739, 53.565 14.890 C 48.682 12.672, 37.339 12.431, 31.748 14.427 Z"/>
+          </g>
+        </svg>
+        <img class="wordmark" src="assets/brand/logo/logo2.png" alt="Connectei">
+      </div>
+    </section>
+    <script>
+      (() => {
+        const tl = gsap.timeline({paused:true, defaults:{ease:'power3.out'}});
+        // O desenho termina exatamente sobre o símbolo na assinatura horizontal.
+        tl.fromTo('.trace-a', {strokeDashoffset:946}, {strokeDashoffset:0, duration:.63, ease:'power1.inOut'}, 0)
+          .fromTo('.trace-b', {strokeDashoffset:1060}, {strokeDashoffset:0, duration:.59, ease:'power1.inOut'}, .24)
+          .fromTo('.drawing', {x:299, y:-14, scale:4.7, rotation:-11}, {x:299, y:-14, scale:2.84, rotation:0, duration:.89}, 0)
+          .from('.brand-dot', {scale:0, y:-105, transformOrigin:'50% 50%', duration:.36, ease:'back.out(2.6)'}, .62)
+          .fromTo('.echo', {rotation:-24, scale:1.32, opacity:.16}, {rotation:-8, scale:.81, opacity:0, duration:1.51, ease:'sine.inOut'}, 0)
+          .to('.drawing', {x:0, y:0, scale:1, duration:.54, ease:'power3.inOut'}, .91)
+          .fromTo('.wordmark', {clipPath:'inset(0 100% 0 22.3%)'}, {clipPath:'inset(0 0% 0 22.3%)', duration:.42, ease:'power2.inOut'}, 1.215)
+          .to('.wordmark', {clipPath:'inset(0 0% 0 0%)', duration:.02}, 1.65)
+          .to('.drawing', {opacity:0, duration:.025}, 1.67)
+          .to('.light', {opacity:.18, duration:.82, ease:'sine.inOut'}, 1.03);
+        window.__timelines['connectei'] = tl;
+      })();
+    </script>
+  </div>
+</template>

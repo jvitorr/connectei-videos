@@ -1,0 +1,38 @@
+<template id="desktop-template">
+  <div data-composition-id="desktop" data-width="1920" data-height="1080" data-duration="5.5">
+    <section class="stage desktop">
+      <img class="wordmark" src="assets/brand/logo/logo3.png" alt="Connectei">
+      <div class="copy">
+        <h2>Ligue pelo<br><strong>computador.</strong></h2>
+        <p>Abra a conversa<br>e clique em <b>Ligar</b>.</p>
+      </div>
+      <div class="window" data-layout-allow-overflow>
+        <div class="camera">
+          <img src="assets/ligacoes/ligar.png" alt="Botão Ligar no cabeçalho da conversa">
+          <img class="dial" src="assets/ligacoes/chamando.png" alt="Chamando pelo WhatsApp da loja">
+          <img class="live" src="assets/ligacoes/em-ligacao.png" alt="Em ligação, com controles Silenciar e Desligar">
+        </div>
+        <svg class="pointer" viewBox="0 0 70 80" aria-hidden="true">
+          <path d="M7 6L63 43L39 47L52 70L39 76L26 52L9 70Z" fill="currentColor" stroke="white" stroke-width="5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
+    <script>
+      (() => {
+        const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+        tl.from('.window', { x: 155, scale: .85, duration: .6 }, 0)
+          .from('.copy', { y: 64, opacity: 0, duration: .46 }, 0)
+          .to('.camera', { scale: 2.65, x: -2390, y: 0, duration: .83, ease: 'power3.inOut' }, .92)
+          .from('.pointer', { x: 200, y: 350, opacity: 0, duration: .86, ease: 'power2.inOut' }, 1.31)
+          .to('.pointer', { scale: .75, yoyo: true, repeat: 1, duration: .13 }, 2.25)
+          .to('.pointer', { opacity: 0, y: 36, duration: .2 }, 2.43)
+          .from('.dial', { opacity: 0, duration: .11 }, 2.41)
+          .to('.camera', { scale: 1.78, x: -607, y: -143, duration: .7, ease: 'power3.inOut' }, 2.44)
+          .from('.live', { opacity: 0, duration: .12 }, 3.9)
+          .to('.camera', { scale: .75, x: 0, y: 0, duration: .76, ease: 'power3.inOut' }, 4.62);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['desktop'] = tl;
+      })();
+    </script>
+  </div>
+</template>

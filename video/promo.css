@@ -1,0 +1,139 @@
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+#promo {
+  width: 1920px;
+  height: 1080px;
+  position: relative;
+  overflow: hidden;
+  color: var(--ink);
+  background: var(--brand-50);
+  font: 500 48px/1.22 var(--font-primary);
+  letter-spacing: -1.15px;
+  --lift: 0 42px 105px -40px color-mix(in srgb, var(--brand-800) 48%, transparent);
+}
+.clip, .stage { position: absolute; inset: 0; }
+.stage { background: radial-gradient(ellipse at 5% 10%, white 14%, var(--brand-50) 55%, var(--brand-100)); }
+.wordmark { position: absolute; left: 150px; top: 110px; width: 310px; }
+.copy { position: absolute; left: 150px; top: 333px; }
+h1, h2 { font-weight: 800; line-height: 1.03; letter-spacing: -.042em; }
+h1 { font-size: 131px; }
+h2 { font-size: 120px; }
+strong {
+  display: inline-block;
+  font-weight: 900;
+  padding-right: .05em;
+  padding-bottom: .06em;
+  color: transparent;
+  background: var(--brand-gradient);
+  background-clip: text;
+}
+p { color: var(--secondary); margin-top: 30px; }
+aside { color: var(--brand-700); font-weight: 700; font-size: 35px; margin-top: 60px; letter-spacing: -.55px; }
+.intro { background: linear-gradient(109deg, white, var(--brand-50) 50%, var(--brand-200) 140%); }
+.signal {
+  position: absolute;
+  width: 640px;
+  height: 640px;
+  top: 220px;
+  left: 1080px;
+  display: grid;
+  place-items: center;
+}
+.signal i, .receiver { position: absolute; border-radius: 50%; }
+.signal i {
+  width: 625px;
+  height: 625px;
+  border: 5px solid color-mix(in srgb, var(--gradient-mid) 42%, transparent);
+  background: color-mix(in srgb, var(--gradient-mid) 9%, transparent);
+}
+.receiver {
+  width: 400px;
+  height: 400px;
+  display: grid;
+  place-items: center;
+  background: var(--brand-gradient);
+  box-shadow: inset 0 8px 12px #ffffff3a, inset 0 -12px 22px #33113720, 0 44px 72px -28px #79388d80;
+}
+.receiver svg { width: 52%; }
+.orb {
+  position: absolute;
+  width: 1100px;
+  height: 1100px;
+  left: 885px;
+  top: -10px;
+  border-radius: 50%;
+  background: var(--brand-gradient);
+  box-shadow: 0 0 0 48px #a83c9512, 0 0 0 100px #a83c950a;
+}
+.phone, .window {
+  position: absolute;
+  overflow: hidden;
+  isolation: isolate;
+  background: white;
+  box-shadow: var(--lift);
+}
+.phone {
+  width: 430px;
+  height: 930px;
+  left: 1200px;
+  top: 75px;
+  border-radius: 52px;
+  box-shadow: 0 0 0 12px var(--gray-800), 0 0 0 16px var(--gray-500), var(--lift);
+}
+.phone img { position: absolute; inset: 0; width: 100%; }
+.tap, .play-ring {
+  position: absolute;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  top: 217px;
+  left: 250px;
+  background: #ffffff85;
+  border: 3px solid white;
+  box-shadow: 0 5px 15px #0002;
+}
+.desktop .copy { left: 115px; top: 370px; }
+.desktop .wordmark { left: 115px; }
+.desktop h2 { font-size: 94px; }
+.desktop p { font-size: 44px; }
+.desktop b { color: var(--brand-600); }
+.window {
+  width: 1080px;
+  height: 675px;
+  left: 745px;
+  top: 202px;
+  border-radius: 28px;
+  outline: 8px solid white;
+}
+.camera, .recording-camera {
+  position: absolute;
+  width: 1440px;
+  height: 900px;
+  transform: scale(.75);
+  transform-origin: 0 0;
+}
+.window img { width: 100%; position: absolute; inset: 0; }
+.pointer { position: absolute; width: 62px; left: 556px; top: 133px; transform-origin: 6px 6px; filter: drop-shadow(0 8px 8px #0003); }
+.archive { background: linear-gradient(150deg, var(--brand-50), white 45%, var(--brand-100)); }
+.story { position: absolute; width: 100%; top: 106px; text-align: center; }
+.story h2 { font-size: 92px; }
+.story p { margin-top: 12px; font-size: 42px; }
+.archive .window { top: 334px; left: 213px; transform: scale(.94); }
+.archive .phone { top: 343px; left: 1360px; width: 304px; height: 658px; border-radius: 34px; }
+.play-ring {
+  width: 120px;
+  height: 120px;
+  top: 228px;
+  left: 165px;
+  border: 5px solid var(--primary);
+  background: transparent;
+}
+.sign { color: var(--ink); background: var(--paper); }
+.glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 62% 120% at 100% 120%, var(--gradient-start), transparent),
+              radial-gradient(ellipse 65% 100% at 0 -15%, var(--brand-800), transparent);
+}
+.signature { position: absolute; width: 900px; left: 510px; top: 360px; }
+#fecho { position: absolute; top: 607px; width: 100%; margin: 0; font-size: 54px; text-align: center; color: var(--ink); }

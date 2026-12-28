@@ -1,0 +1,35 @@
+<template id="mobile-template">
+  <div data-composition-id="mobile" data-width="1920" data-height="1080" data-duration="5.5">
+    <section class="stage mobile">
+      <div class="orb" data-layout-allow-overflow></div>
+      <img class="wordmark" src="assets/brand/logo/logo3.png" alt="Connectei">
+      <div class="copy">
+        <h2>Atenda pelo<br><strong>celular.</strong></h2>
+        <p>Receba a ligação sem sair<br>da conversa.</p>
+        <aside>Avise o contato sobre a gravação.</aside>
+      </div>
+      <div id="movel" class="phone" data-layout-allow-overflow>
+        <img src="assets/ligacoes/05-atender.png" alt="Chamada de Ana Beatriz com as opções Rejeitar e Atender">
+        <img id="ativa" src="assets/ligacoes/mobile-gravacao.png" alt="Chamada em andamento e aviso de gravação">
+        <div class="tap"></div>
+      </div>
+    </section>
+    <script>
+      (() => {
+        const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+        tl.from('#movel', { y: 165, scale: .78, rotation: 7, duration: .72 }, 0)
+          .from('.copy', { x: -75, opacity: 0, duration: .46 }, 0)
+          .from('.orb', { scale: .6, duration: 1.2 }, 0)
+          .to('#movel', { scale: 2.05, y: 450, duration: .84, ease: 'power3.inOut' }, 1.04)
+          .fromTo('.tap', { opacity: 0, scale: .3 }, { opacity: 1, scale: 1, duration: .26 }, 2.3)
+          .to('.tap', { scale: .68, duration: .14 }, 2.56)
+          .to('.tap', { opacity: 0, scale: 1.8, duration: .36 }, 2.7)
+          .from('#ativa', { opacity: 0, duration: .13 }, 2.7)
+          .from('aside', { opacity: 0, y: 18, duration: .42 }, 2.78)
+          .to('#movel', { scale: 1, y: 0, duration: .82, ease: 'power3.inOut' }, 4.38);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['mobile'] = tl;
+      })();
+    </script>
+  </div>
+</template>

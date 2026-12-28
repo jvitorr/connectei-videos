@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Connectei • Ligações pelo WhatsApp</title>
+  <link rel="stylesheet" href="assets/brand/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/brand/theme.css">
+  <link rel="stylesheet" href="reels.css">
+  <script src="vendor/gsap.min.js"></script>
+</head>
+<body>
+  <main id="reel" data-composition-id="reel" data-start="0" data-duration="24" data-fps="30" data-width="1080" data-height="1920">
+    <div class="clip" id="abertura" data-composition-id="connectei" data-composition-src="compositions/connectei.html" data-start="0" data-duration="2.033333" data-track-index="0"></div>
+    <div class="clip" id="ligacao" data-composition-id="alo" data-composition-src="compositions/alo.html" data-start="2.033333" data-duration="2.866667" data-track-index="0"></div>
+    <div class="clip" id="atender" data-composition-id="celular" data-composition-src="compositions/celular.html" data-start="4.9" data-duration="3.833333" data-track-index="0"></div>
+    <div class="clip" id="ligar" data-composition-id="computador" data-composition-src="compositions/computador.html" data-start="8.733333" data-duration="5.7" data-track-index="0"></div>
+    <div class="clip" id="ouvir" data-composition-id="nota" data-composition-src="compositions/nota.html" data-start="14.433333" data-duration="5.7" data-track-index="0"></div>
+    <div class="clip" id="encerrar" data-composition-id="final" data-composition-src="compositions/final.html" data-start="20.133333" data-duration="3.866667" data-track-index="0"></div>
+    <audio id="musica" data-start="0" data-duration="24" data-track-index="1" src="assets/ligacoes/trilha.m4a"></audio>
+    <audio id="gestos" data-start="0" data-duration="24" data-track-index="2" src="art/gestos.m4a"></audio>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines.reel = gsap.timeline({ paused: true });
+    </script>
+  </main>
+</body>
+</html>

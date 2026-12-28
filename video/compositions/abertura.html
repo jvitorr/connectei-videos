@@ -1,0 +1,36 @@
+<template id="abertura-template">
+  <div data-composition-id="abertura" data-width="1920" data-height="1080" data-duration="3.5">
+    <section class="stage intro">
+      <img class="wordmark" src="assets/brand/logo/logo3.png" alt="Connectei">
+      <div class="copy">
+        <h1>Ligações pelo<br><strong>WhatsApp.</strong></h1>
+        <p id="subtitulo"></p>
+      </div>
+      <div class="signal" data-layout-allow-overflow>
+        <i></i><i></i><i></i>
+        <div class="receiver">
+          <svg viewBox="0 0 100 100" fill="white" aria-hidden="true">
+            <path d="M16 10 Q9 11 9 19 C9 55 45 91 81 91 Q90 91 91 82 L92 69 Q92 63 85 61 L68 56 Q63 55 60 59 L54 66 Q42 61 33 46 L41 39 Q45 36 44 31 L39 15 Q37 8 31 8 Z"/>
+            <path d="M57 12 Q83 15 88 43 M57 28 Q70 30 72 43" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <script>
+      (() => {
+        document.getElementById('subtitulo').textContent = window.textosDaPromo().subtitulo;
+        const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+        tl.from('.copy', { x: -64, duration: .65 }, 0)
+          .from('strong', { y: 46, opacity: 0, duration: .55 }, .13)
+          .from('#subtitulo', { y: 40, opacity: 0, duration: .53 }, .4)
+          .from('.receiver', { scale: .65, rotation: -21, duration: .75, ease: 'back.out(1.8)' }, 0)
+          .fromTo('.signal i', { scale: .6, opacity: .8 }, { scale: 1.85, opacity: 0, stagger: .33, repeat: 1, duration: 1.09, ease: 'sine.out' }, 0)
+          .to('.receiver svg', { rotation: 10, duration: .085, repeat: 7, yoyo: true, ease: 'sine.inOut' }, .76)
+          .to('.signal', { scale: 1.22, duration: .45, ease: 'power3.in' }, 3.05)
+          .to('.copy', { y: -38, opacity: 0, duration: .28, ease: 'power2.in' }, 3.22);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['abertura'] = tl;
+      })();
+    </script>
+  </div>
+</template>

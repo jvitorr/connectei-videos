@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Connectei • Capa do Reels de ligações</title>
+  <link rel="stylesheet" href="assets/brand/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/brand/theme.css">
+  <link rel="stylesheet" href="reels.css">
+  <style>
+    .cover { background:linear-gradient(167deg,var(--paper) 10%,var(--thread) 47%,var(--brand-100) 73%,var(--brand-200)); }
+    .cover > .brand { position:absolute; left:353px; top:457px; width:374px; }
+    .cover h1 { top:591px; font-size:129px; }
+    .cover h1 .accent { font-size:164px; }
+    .cover .burst { top:947px; opacity:.37; transform:rotate(-14deg); }
+    .cover .mobile-screen { top:1030px; left:142px; width:762px; height:1650px; transform:rotate(-6deg); border-radius:79px; }
+    .cover .hero { top:732px; left:558px; transform:scale(.74) rotate(16deg); }
+    .cover .pulse { width:381px; height:381px; border-color:color-mix(in srgb,var(--gradient-end) 40%,transparent); }
+    .cover .pulse:nth-child(2) { width:471px; height:471px; opacity:.45; }
+  </style>
+</head>
+<body>
+  <main id="reel" data-composition-id="capa" data-width="1080" data-height="1920" data-start="0" data-duration="1" data-fps="30">
+    <div class="scene cover">
+      <div class="burst" data-layout-allow-overflow></div>
+      <img class="brand" src="assets/brand/logo/logo3.png" alt="Connectei">
+      <h1><span>Ligações pelo</span><span class="accent">WhatsApp</span></h1>
+      <div class="mobile-screen" data-layout-allow-overflow>
+        <img src="assets/ligacoes/05-atender.png" alt="Ligação recebida no chat da Connectei">
+      </div>
+      <div class="hero" data-layout-allow-overflow>
+        <div class="pulse"></div><div class="pulse"></div>
+        <div class="call"><img src="art/phone.svg" alt=""></div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<template id="computador-template">
+  <div data-composition-id="computador" data-width="1080" data-height="1920" data-duration="5.7">
+    <section class="scene computer" data-theme="dark">
+      <h2><span>Ligue pelo</span><span>computador.</span></h2>
+      <div class="desktop-screen" data-layout-allow-overflow>
+        <div class="windowbar"><b></b><b></b><b></b><img src="assets/brand/logo/logo3.png" alt="Connectei"></div>
+        <div class="camera">
+          <img src="assets/ligacoes/ligar.png" alt="Conversa no desktop">
+          <img class="dial" src="assets/ligacoes/chamando.png" alt="Chamando">
+          <img class="live" src="assets/ligacoes/em-ligacao.png" alt="Em ligação">
+        </div>
+      </div>
+      <div class="action" data-theme="light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-17.7-17.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.28-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.58 2.8.7a2 2 0 0 1 1.72 2Z"/></svg> Ligar</div>
+      <div class="click"></div>
+      <img class="cursor" src="art/pointer.svg" alt="">
+      <div class="call-panel" data-theme="light">
+        <div class="person">AB</div>
+        <div class="contact">Ana Beatriz</div>
+        <div class="dial-info">
+          <strong>Chamando… · WhatsApp Loja</strong>
+        </div>
+        <div class="live-info">
+          <strong>Em ligação · WhatsApp Loja</strong>
+        </div>
+        <div class="advisory">Avise o contato sobre a gravação.</div>
+        <div class="timer"><span class="previous">02:33</span><span class="elapsed">02:34</span></div>
+      </div>
+      <div class="signal" aria-hidden="true"><i style="height:16%"></i><i style="height:25%"></i><i style="height:18%"></i><i style="height:38%"></i><i style="height:58%"></i><i style="height:78%"></i><i style="height:45%"></i><i style="height:28%"></i><i style="height:59%"></i><i style="height:100%"></i><i style="height:66%"></i><i style="height:47%"></i><i style="height:32%"></i><i style="height:18%"></i><i style="height:38%"></i><i style="height:53%"></i><i style="height:70%"></i><i style="height:40%"></i><i style="height:23%"></i><i style="height:42%"></i><i style="height:77%"></i><i style="height:96%"></i><i style="height:70%"></i><i style="height:39%"></i><i style="height:19%"></i><i style="height:33%"></i><i style="height:48%"></i><i style="height:26%"></i><i style="height:12%"></i></div>
+    </section>
+    <script>
+      (() => {
+        const tl = gsap.timeline({paused:true, defaults:{ease:'power3.out'}});
+        tl.from('.desktop-screen', {x:940, rotation:8, duration:.47}, 0)
+          .from('h2 span', {y:100, opacity:0, duration:.36, stagger:.12}, 0)
+          .to('.desktop-screen', {scale:1.16, opacity:.32, duration:.45, ease:'power2.inOut'}, .74)
+          .from('.action', {x:244, y:-173, scale:.16, opacity:0, duration:.45, ease:'back.out(1.3)'}, .74)
+          .from('.cursor', {x:335, y:376, opacity:0, duration:.59, ease:'power3.inOut'}, 1.20)
+          .to('.cursor', {scale:.72, duration:.1, repeat:1, yoyo:true}, 1.8)
+          .to('.action', {scale:.93, duration:.1, repeat:1, yoyo:true}, 1.8)
+          .fromTo('.click', {scale:.4, opacity:1}, {scale:2, opacity:0, immediateRender:false, duration:.36}, 1.9)
+          .to('.cursor', {opacity:0, y:76, duration:.17}, 1.98)
+          .to('.action', {opacity:0, scale:1.23, duration:.16}, 2.05)
+          .from('.dial', {opacity:0, duration:.08}, 2.05)
+          .from('.call-panel', {opacity:0, scale:.55, duration:.39, ease:'back.out(1.2)'}, 2.09)
+          .from('.person', {rotation:-20, scale:.45, duration:.34}, 2.14)
+          .to('.dial-info', {opacity:0, y:-17, duration:.12}, 3.36)
+          .from('.live', {opacity:0, duration:.08}, 3.41)
+          .from('.live-info', {opacity:0, y:36, duration:.23}, 3.41)
+          .from('.timer', {opacity:0, y:22, duration:.21}, 3.41)
+          .from('.signal', {scaleY:.01, opacity:0, duration:.26}, 3.41)
+          .to('.signal i', {scaleY:.28, duration:.19, stagger:.012, repeat:5, yoyo:true, ease:'sine.inOut'}, 3.45)
+          .to('.previous', {opacity:0, y:-26, duration:.11}, 4.33)
+          .from('.elapsed', {opacity:0, y:26, duration:.13}, 4.39)
+          .to('.desktop-screen', {opacity:0, duration:.32}, 5.03)
+          .to('h2', {y:-107, opacity:0, duration:.3, ease:'power2.in'}, 5.04)
+          .to('.call-panel', {scale:1.2, opacity:0, duration:.24, ease:'power2.in'}, 5.08)
+          .to('.signal', {x:0, y:0, scaleX:1, scaleY:1, color:'var(--gradient-end, currentColor)', duration:.5, ease:'power3.inOut'}, 5.17);
+        window.__timelines['computador'] = tl;
+      })();
+    </script>
+  </div>
+</template>

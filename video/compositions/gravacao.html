@@ -1,0 +1,33 @@
+<template id="gravacao-template">
+  <div data-composition-id="gravacao" data-width="1920" data-height="1080" data-duration="6">
+    <section class="stage archive">
+      <div class="story">
+        <h2>Ouça a ligação <strong>de novo.</strong></h2>
+        <p>O áudio fica salvo como nota privada na conversa.</p>
+      </div>
+      <div class="window" data-layout-allow-overflow>
+        <div class="recording-camera">
+          <img src="assets/ligacoes/desktop-nota.png" alt="Nota privada com o áudio da ligação no computador">
+        </div>
+        <div class="play-ring"></div>
+      </div>
+      <div class="phone">
+        <img src="assets/ligacoes/mobile-nota.png" alt="Nota privada com o áudio da ligação no celular">
+      </div>
+    </section>
+    <script>
+      (() => {
+        const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+        tl.from('.story', { y: -48, opacity: 0, duration: .48 }, 0)
+          .from('.window', { y: 106, scale: .92, duration: .68 }, 0)
+          .from('.phone', { y: 135, opacity: 0, duration: .64 }, .16)
+          .to('.recording-camera', { scale: 2.62, x: -2720, y: -1405, duration: 1.02, ease: 'power3.inOut' }, 1.38)
+          .fromTo('.play-ring', { opacity: 0, scale: .72 }, { opacity: 1, scale: 1, duration: .35 }, 2.45)
+          .to('.play-ring', { opacity: 0, scale: 1.5, duration: .67, repeat: 1 }, 2.8)
+          .to('.recording-camera', { scale: .75, x: 0, y: 0, duration: .82, ease: 'power3.inOut' }, 4.6);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['gravacao'] = tl;
+      })();
+    </script>
+  </div>
+</template>
