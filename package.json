@@ -19,7 +19,7 @@
     "build": "npm test && npm run check && npm run render",
     "rea": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/rea-video --lang en",
     "frames": "hyperframes snapshot video --at 2,4.4,6.2,8.3,10,11.6,13,14.1,15.6,18.4,22 -o renders/frames",
-    "prepare": "mkdir -p video/vendor reels/vendor reels/assets && cp node_modules/gsap/dist/gsap.min.js video/vendor/ && cp video/vendor/gsap.min.js reels/vendor/ && cp -R video/assets/brand video/assets/ligacoes reels/assets/",
+    "prepare": "mkdir -p video/vendor reels/vendor reels/assets && cp node_modules/gsap/dist/gsap.min.js video/vendor/ && cp video/vendor/gsap.min.js reels/vendor/ && cp -R video/assets/brand video/assets/ligacoes reels/assets/ && npm run lens:prepare",
     "reels": "hyperframes preview reels",
     "reels:check": "hyperframes check reels --safe-zone reels",
     "reels:capa": "hyperframes snapshot reels/capa.html --at 0.5 --no-end -o renders/capa",
@@ -27,6 +27,9 @@
     "vinheta:preparar": "node scripts/vinheta.mjs",
     "vinheta:vertical": "hyperframes render .generated/vertical --workers 1 --low-memory-mode --strict --no-best-effort -o renders/vinheta-vertical.mp4",
     "vinheta:horizontal": "hyperframes render .generated/horizontal --workers 1 --low-memory-mode --strict --no-best-effort -o renders/vinheta-horizontal.mp4",
-    "vinheta": "npm run vinheta:preparar && npm run vinheta:vertical && npm run vinheta:horizontal"
+    "vinheta": "npm run vinheta:preparar && npm run vinheta:vertical && npm run vinheta:horizontal",
+    "lens:prepare": "mkdir -p lens/vendor && cp node_modules/gsap/dist/gsap.min.js video/assets/brand/fonts/app/Gilroy-Bold.woff video/assets/brand/fonts/app/Gilroy-Medium.woff lens/vendor/",
+    "lens:check": "hyperframes check lens",
+    "lens:render": "hyperframes render lens --workers 3 --no-best-effort -o renders/connectei-lens.mp4"
   }
 }

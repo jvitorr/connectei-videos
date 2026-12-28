@@ -18,3 +18,9 @@ reels/vendor/
 reels/assets/
 
 .generated/
+
+lens/vendor/
+lens/.transcode-cache/
+lens/.thumbnails/
+
+!referencias/connectei-lens-2.1.2.mp4

@@ -105,3 +105,11 @@ npm run rea -- --help
 ```
 
 A CLI de análise é independente da renderização. As dependências locais, os MP4 das referências e os arquivos exportados ficam fora do versionamento.
+
+## Connectei Lens 2.1.2
+
+A campanha de 34,4 segundos está em [lens](lens/). Rode `npm ci` e use `npx hyperframes preview lens` para editar. `npm run lens:check` verifica a montagem. `npm run lens:render` exporta `renders/connectei-lens.mp4` em Full HD a 30 fps.
+
+A captura de adição vem da demonstração no iPhone SE em velocidade 1,65×. A moldura de Pro Max é uma composição gráfica. Quatro cenas usam os pares de vídeos do app 2.1.2. A cena de luz azul usa as grades de quatro cores dos residuais no bloco e nos óculos. O comando `bash scripts/lens-media.sh ../connectei-lens` regenera as comparações a partir do código dessa versão. A montagem normal já inclui as mídias prontas.
+
+O arquivo `film.js` sincroniza os valores e a régua com os vídeos. A faixa `lens/assets/trilha.m4a` usa o áudio do vídeo LangEase fornecido pelo solicitante, a 92,5% do andamento original, com fade final. Confirme os direitos de uso antes de divulgar.

@@ -1,5 +1,11 @@
 # Referências de vídeo
 
+## Campanhas da Connectei
+
+[Connectei Lens 2.1.2 — vídeo aprovado](connectei-lens-2.1.2.mp4) · 34,4 s · 1920 × 1080 · 30 fps. O [projeto editável](../lens/) usa uma moldura de celular e legendas animadas. A trilha da referência externa ainda precisa de verificação de licença para divulgação comercial.
+
+## Referências externas
+
 Os links nos tempos abrem os trechos do YouTube. Os links MP4 apontam para os originais locais nesta pasta. O catálogo pode ser compartilhado sem redistribuir os vídeos.
 
 | Lançamento | Arquivo local | Duração | Resolução | Quadros/s |
